@@ -6,3 +6,4 @@ export const usersTable = pgTable("users", {
   email: varchar({ length: 255 }).notNull().unique(),
   credits: integer().default(5),
 });
+ 
