@@ -58,16 +58,18 @@ const Hero = () => {
             return;
         }
         setIsLoading(true);
+        const projectId = crypto.randomUUID()
         const resutlt = await axios.post('/api/project',{
             userInput: userInput,
             device: selectedDevice,
-            projectId: crypto.randomUUID(),
+            projectId: projectId,
         })
 
         console.log(resutlt.data);
         setIsLoading(false);
 
         // navigate to project Route
+        router.push('/project/'+projectId);
 
     }
 

@@ -1,0 +1,20 @@
+import Image from 'next/image'
+import React from 'react'
+import { Button } from '@/components/ui/button'
+import { Save } from 'lucide-react'
+
+const ProjectHeader = () => {
+  return (
+    <div className='flex items-center justify-between p-3 shadow'>
+      <div className="flex gap-2 items-center ">
+        <Image src={"/uiuxpilotLogo.png"} alt='logo' width={40} height={40} />
+        <h2 className='text-xl font-semibold'>
+          <span className='text-orange-600'> UIUX </span> Pilot
+        </h2>
+      </div>
+      <Button> <Save /> Save</Button>
+    </div>
+  )
+}
+
+export default ProjectHeader
